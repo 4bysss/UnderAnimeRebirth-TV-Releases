@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.1.0",
   "apkUrl": "https://github.com/4bysss/UnderAnimeRebirth-TV-Releases/releases/latest/download/underanime-tv.apk",
-  "changelog": "Nuevo reproductor para TV con pantalla completa limpia, controles claros, selector de servidores bajo demanda, navegacion entre episodios y restauracion del icono y la paleta original.",
+  "changelog": "Nueva interfaz para TV con destacados, últimos episodios y ranking. Teclado para mando, acceso rápido a Mi lista, reanudación, orden de episodios y selección de servidor con foco visible. Mejoras en la navegación y el uso de memoria.",
   "mandatory": false,
-  "sha256": "e1a42821f4e02c835a8bcbf600d63b88654b2d1e030cdf879d68b4d14c25d478"
+  "sha256": "66e6abe935e8760153eea41fd76a0621fafa0e146fd1362a4780f7fcb323edb2"
 }
